@@ -1,4 +1,4 @@
-# Welcome to gulp-builder package documentation page.
+# gulp-builder documentation page.
 > Estimated release on August 2015
 
 <br/>
