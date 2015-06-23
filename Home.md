@@ -12,7 +12,7 @@
 ## Index
  1. Introduction
  2. Features
- 3. Starting
+ 3. Get started
  4. More uses
  5. Available tasks
  6. Available utils
