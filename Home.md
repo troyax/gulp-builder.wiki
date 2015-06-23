@@ -11,8 +11,9 @@
 <br/>
 ## Index
  1. Introduction
- 2. Starting
- 3. More uses
- 4. Available tasks
- 5. Available utils
- 6. Available npm packages
+ 2. Features
+ 3. Starting
+ 4. More uses
+ 5. Available tasks
+ 6. Available utils
+ 7. Available npm packages
