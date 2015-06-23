@@ -16,4 +16,3 @@
  4. More uses
  5. Available tasks
  6. Available utils
- 7. Available npm packages
